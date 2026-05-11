@@ -39,7 +39,7 @@ def deletar_usuario(id):
 
 #MENU
 while True:
-    print('CRUD dde usuarios')
+    print('CRUD de usuarios')
     print('1 - Criar usuario')
     print('2 - Listar usuarios')
     print('3 - Atualizar usuario')
